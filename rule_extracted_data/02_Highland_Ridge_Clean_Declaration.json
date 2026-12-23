@@ -1,0 +1,108 @@
+{
+    "insurer_name": "Highland Ridge Assurance",
+    "policy_number": "HRA-TX-26-20831",
+    "named_insured": "Taylor Example",
+    "policy_term": "01/01/2026 – 07/01/2026",
+    "term_length": "Six months",
+    "state": "Texas",
+    "vehicle": {
+        "year": 2022,
+        "make": "Toyota",
+        "model": "Camry"
+    },
+    "coverages": [
+        {
+            "coverage_name": "Bodily Injury Liability",
+            "limit": "$30,000 per person / $60,000 per accident",
+            "deductible": "N/A",
+            "base_premium": 220.0,
+            "source_page": 1
+        },
+        {
+            "coverage_name": "Property Damage Liability",
+            "limit": "$25,000 per accident",
+            "deductible": "N/A",
+            "base_premium": 110.0,
+            "source_page": 1
+        },
+        {
+            "coverage_name": "Personal Injury Protection (PIP)",
+            "limit": "$2,500 per person",
+            "deductible": "N/A",
+            "base_premium": 65.0,
+            "source_page": 1
+        },
+        {
+            "coverage_name": "Uninsured/Underinsured Motorist BI",
+            "limit": "$30,000 per person / $60,000 per accident",
+            "deductible": "N/A",
+            "base_premium": 85.0,
+            "source_page": 1
+        },
+        {
+            "coverage_name": "Other Than Collision (Comprehensive)",
+            "limit": "Actual cash value",
+            "deductible": "$500",
+            "base_premium": 110.0,
+            "source_page": 1
+        },
+        {
+            "coverage_name": "Collision",
+            "limit": "Actual cash value",
+            "deductible": "$1,000",
+            "base_premium": 190.0,
+            "source_page": 1
+        }
+    ],
+    "base_premium": 780.0,
+    "premium_adjustments": [
+        {
+            "adjustment_name": "Safe-driver discount",
+            "amount": 25.0,
+            "adjustment_type": "discount",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "Multi-policy discount",
+            "amount": 25.0,
+            "adjustment_type": "discount",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "Autopay discount",
+            "amount": 15.0,
+            "adjustment_type": "discount",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "At-fault accident surcharge",
+            "amount": 60.0,
+            "adjustment_type": "surcharge",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "Roadside assistance endorsement",
+            "amount": 20.0,
+            "adjustment_type": "endorsement",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "Rental reimbursement endorsement",
+            "amount": 28.0,
+            "adjustment_type": "endorsement",
+            "source_page": 1
+        },
+        {
+            "adjustment_name": "Policy fee",
+            "amount": 15.0,
+            "adjustment_type": "fee",
+            "source_page": 1
+        }
+    ],
+    "declared_total": 838.0,
+    "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+    "calculated_total": 838.0,
+    "review_required": false,
+    "review_reasons": [],
+    "extraction_status": "completed"
+}

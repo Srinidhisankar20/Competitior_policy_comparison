@@ -1,0 +1,484 @@
+{
+    "report_name": "PolicyCompare AI - Competitive Analysis",
+    "policy_count": 3,
+    "insurers": [
+        "Colton Creek Mutual",
+        "Highland Ridge Assurance",
+        "River Valley Indemnity"
+    ],
+    "coverage_comparison": {
+        "Bodily Injury Liability": {
+            "Colton Creek Mutual": {
+                "original_name": "Bodily Injury Liability",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 180.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Bodily Injury Liability",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 220.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Bodily Injury Liability",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 150.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Property Damage Liability": {
+            "Colton Creek Mutual": {
+                "original_name": "Property Damage Liability",
+                "limit": "$25,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 95.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Property Damage Liability",
+                "limit": "$25,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 110.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Property Damage Liability",
+                "limit": "$25,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 80.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Personal Injury Protection (PIP)": {
+            "Colton Creek Mutual": {
+                "original_name": "Personal Injury Protection (PIP)",
+                "limit": "$2,500 per person",
+                "deductible": "N/A",
+                "base_premium": 55.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Personal Injury Protection (PIP)",
+                "limit": "$2,500 per person",
+                "deductible": "N/A",
+                "base_premium": 65.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Personal Injury Protection (PIP)",
+                "limit": "$2,500 per person",
+                "deductible": "N/A",
+                "base_premium": 45.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Uninsured/Underinsured Motorist BI": {
+            "Colton Creek Mutual": {
+                "original_name": "Uninsured/Underinsured Motorist BI",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 70.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Uninsured/Underinsured Motorist BI",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 85.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Uninsured/Underinsured Motorist BI",
+                "limit": "$30,000 per person / $60,000 per accident",
+                "deductible": "N/A",
+                "base_premium": 60.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Comprehensive": {
+            "Colton Creek Mutual": {
+                "original_name": "Other Than Collision (Comprehensive)",
+                "limit": "Actual cash value",
+                "deductible": "$500",
+                "base_premium": 90.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Other Than Collision (Comprehensive)",
+                "limit": "Actual cash value",
+                "deductible": "$500",
+                "base_premium": 110.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Other Than Collision (Comprehensive)",
+                "limit": "Actual cash value",
+                "deductible": "$500",
+                "base_premium": 75.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Collision": {
+            "Colton Creek Mutual": {
+                "original_name": "Collision",
+                "limit": "Actual cash value",
+                "deductible": "$1,000",
+                "base_premium": 160.0,
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "original_name": "Collision",
+                "limit": "Actual cash value",
+                "deductible": "$1,000",
+                "base_premium": 190.0,
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "original_name": "Collision",
+                "limit": "Actual cash value",
+                "deductible": "$1,000",
+                "base_premium": 130.0,
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        }
+    },
+    "premium_comparison": [
+        {
+            "insurer_name": "River Valley Indemnity",
+            "base_premium": 540.0,
+            "declared_total": 585.0,
+            "calculated_total": 585.0,
+            "review_required": false
+        },
+        {
+            "insurer_name": "Colton Creek Mutual",
+            "base_premium": 650.0,
+            "declared_total": 697.0,
+            "calculated_total": 697.0,
+            "review_required": false
+        },
+        {
+            "insurer_name": "Highland Ridge Assurance",
+            "base_premium": 780.0,
+            "declared_total": 838.0,
+            "calculated_total": 838.0,
+            "review_required": false
+        }
+    ],
+    "adjustment_comparison": {
+        "Safe-driver discount": {
+            "Colton Creek Mutual": {
+                "amount": 35.0,
+                "type": "discount",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 25.0,
+                "type": "discount",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 30.0,
+                "type": "discount",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Multi-policy discount": {
+            "Colton Creek Mutual": {
+                "amount": 30.0,
+                "type": "discount",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 25.0,
+                "type": "discount",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 25.0,
+                "type": "discount",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Autopay discount": {
+            "Colton Creek Mutual": {
+                "amount": 15.0,
+                "type": "discount",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 15.0,
+                "type": "discount",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 15.0,
+                "type": "discount",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "At-fault accident surcharge": {
+            "Colton Creek Mutual": {
+                "amount": 45.0,
+                "type": "surcharge",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 60.0,
+                "type": "surcharge",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 25.0,
+                "type": "surcharge",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Roadside assistance endorsement": {
+            "Colton Creek Mutual": {
+                "amount": 18.0,
+                "type": "endorsement",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 20.0,
+                "type": "endorsement",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 15.0,
+                "type": "endorsement",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Rental reimbursement endorsement": {
+            "Colton Creek Mutual": {
+                "amount": 34.0,
+                "type": "endorsement",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 28.0,
+                "type": "endorsement",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 45.0,
+                "type": "endorsement",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        },
+        "Policy fee": {
+            "Colton Creek Mutual": {
+                "amount": 30.0,
+                "type": "fee",
+                "source_document": "01_Colton_Creek_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "Highland Ridge Assurance": {
+                "amount": 15.0,
+                "type": "fee",
+                "source_document": "02_Highland_Ridge_Clean_Declaration.pdf",
+                "source_page": 1
+            },
+            "River Valley Indemnity": {
+                "amount": 30.0,
+                "type": "fee",
+                "source_document": "03_River_Valley_Clean_Declaration.pdf",
+                "source_page": 1
+            }
+        }
+    },
+    "coverage_equivalence": {
+        "Bodily Injury Liability": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                },
+                "River Valley Indemnity": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                }
+            }
+        },
+        "Property Damage Liability": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "$25,000 per accident",
+                    "deductible": "N/A"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "$25,000 per accident",
+                    "deductible": "N/A"
+                },
+                "River Valley Indemnity": {
+                    "limit": "$25,000 per accident",
+                    "deductible": "N/A"
+                }
+            }
+        },
+        "Personal Injury Protection (PIP)": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "$2,500 per person",
+                    "deductible": "N/A"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "$2,500 per person",
+                    "deductible": "N/A"
+                },
+                "River Valley Indemnity": {
+                    "limit": "$2,500 per person",
+                    "deductible": "N/A"
+                }
+            }
+        },
+        "Uninsured/Underinsured Motorist BI": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                },
+                "River Valley Indemnity": {
+                    "limit": "$30,000 per person / $60,000 per accident",
+                    "deductible": "N/A"
+                }
+            }
+        },
+        "Comprehensive": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "Actual cash value",
+                    "deductible": "$500"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "Actual cash value",
+                    "deductible": "$500"
+                },
+                "River Valley Indemnity": {
+                    "limit": "Actual cash value",
+                    "deductible": "$500"
+                }
+            }
+        },
+        "Collision": {
+            "equivalent": true,
+            "details": {
+                "Colton Creek Mutual": {
+                    "limit": "Actual cash value",
+                    "deductible": "$1,000"
+                },
+                "Highland Ridge Assurance": {
+                    "limit": "Actual cash value",
+                    "deductible": "$1,000"
+                },
+                "River Valley Indemnity": {
+                    "limit": "Actual cash value",
+                    "deductible": "$1,000"
+                }
+            }
+        }
+    },
+    "premium_differences": {
+        "lowest_premium_insurer": "River Valley Indemnity",
+        "lowest_premium": 585.0,
+        "differences": [
+            {
+                "insurer_name": "River Valley Indemnity",
+                "declared_total": 585.0,
+                "difference_from_lowest": 0.0,
+                "percentage_above_lowest": 0.0
+            },
+            {
+                "insurer_name": "Colton Creek Mutual",
+                "declared_total": 697.0,
+                "difference_from_lowest": 112.0,
+                "percentage_above_lowest": 19.15
+            },
+            {
+                "insurer_name": "Highland Ridge Assurance",
+                "declared_total": 838.0,
+                "difference_from_lowest": 253.0,
+                "percentage_above_lowest": 43.25
+            }
+        ]
+    },
+    "adjustment_summary": {
+        "Colton Creek Mutual": {
+            "discounts": 80.0,
+            "surcharges": 45.0,
+            "endorsements": 52.0,
+            "fees": 30.0,
+            "net_adjustment": 47.0
+        },
+        "Highland Ridge Assurance": {
+            "discounts": 65.0,
+            "surcharges": 60.0,
+            "endorsements": 48.0,
+            "fees": 15.0,
+            "net_adjustment": 58.0
+        },
+        "River Valley Indemnity": {
+            "discounts": 70.0,
+            "surcharges": 25.0,
+            "endorsements": 60.0,
+            "fees": 30.0,
+            "net_adjustment": 45.0
+        }
+    },
+    "disclaimer": "Comparison is based on the extracted declaration information. It does not establish identical underwriting assumptions, policy exclusions, or overall insurance suitability."
+}
